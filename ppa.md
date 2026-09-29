@@ -1,0 +1,1 @@
+검색했을때 응용프로그램만 나오고 도움말이 안나와서, [웨이백머신](https://web.archive.org/web/20090215183405/http://www.jonetech.net/) 으로 원본 인스톨러 버전 찾아내어 백업용 첨부: [ppa5.ZIP](https://github.com/user-attachments/files/32794375/ppa5.ZIP)
